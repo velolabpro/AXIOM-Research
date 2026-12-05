@@ -1,8 +1,10 @@
-# AXIOM
+<p align="center">
+  <img src="assets/brand/axiom-logo-light.svg#gh-light-mode-only" alt="AXIOM" width="360">
+  <img src="assets/brand/axiom-logo-dark.svg#gh-dark-mode-only" alt="AXIOM" width="360">
+</p>
 
-**Intelligence from First Principles**
-
-A VELOLAB Research Project
+<p align="center"><strong>Intelligence from First Principles</strong><br>
+A VELOLAB Research Project</p>
 
 | | |
 | --- | --- |
